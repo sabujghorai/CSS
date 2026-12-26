@@ -16,6 +16,7 @@ function setConnected(connected) {
   if (!connected) setListening(false);
 }
 
+
 function setListening(value) {
   listening = value;
   micBtn.classList.toggle("recording", value);
